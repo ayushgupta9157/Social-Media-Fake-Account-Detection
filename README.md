@@ -3,7 +3,7 @@
 # 🛡️ FakeGuard
 ### Fake Social Media Profile Detection and Reporting
 
-![Problem Statement](https://img.shields.io/badge/PS%20ID-SIH25175-blue?style=for-the-badge)
+![Problem Statement](https://img.shields.io/badge/PS%20ID-blue?style=for-the-badge)
 ![Theme](https://img.shields.io/badge/Theme-Cybersecurity%20%7C%20Trust%20%26%20Safety-critical?style=for-the-badge)
 ![Category](https://img.shields.io/badge/Category-Software-success?style=for-the-badge)
 
