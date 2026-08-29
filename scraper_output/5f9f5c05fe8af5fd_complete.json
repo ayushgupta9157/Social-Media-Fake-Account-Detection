@@ -1,0 +1,53 @@
+{
+  "system": {
+    "name": "AUTOMATED HYBRID FAKE PROFILE DETECTION",
+    "version": "V6",
+    "timestamp_utc": "2026-08-20T09:12:59.248933+00:00"
+  },
+  "input": {
+    "url": "https://www.instagram.com/rafa36056/",
+    "platform": "instagram",
+    "username": "rafa36056"
+  },
+  "scraping": {
+    "selected_source": "playwright",
+    "evidence_score": 45,
+    "evidence_fields": [
+      "screen_name",
+      "description",
+      "metadata",
+      "visible_text"
+    ],
+    "status": "SCRAPING_INSUFFICIENT",
+    "reason": "Evidence score too low: 45/100."
+  },
+  "profile_evidence": {
+    "platform": "instagram",
+    "profile_url": "https://www.instagram.com/rafa36056/",
+    "name": "",
+    "screen_name": "rafa36056",
+    "description": "Log in Profile isn't available The link may be broken, or the profile may have been removed. Sign up for Instagram By continuing, you agree to Instagram's Terms of Use and Privacy Policy.",
+    "location": null,
+    "followers_count": null,
+    "friends_count": null,
+    "statuses_count": null,
+    "favourites_count": null,
+    "listed_count": null,
+    "created_at": "",
+    "profile_image_url": "",
+    "verified": null,
+    "protected": null,
+    "_meta": {
+      "bingbot": "noarchive",
+      "apple-mobile-web-app-status-bar-style": "default",
+      "mobile-web-app-capable": "yes",
+      "viewport": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=2, viewport-fit=cover",
+      "theme-color": "#FFFFFF",
+      "color-scheme": "light"
+    },
+    "_title": "Profile isn't available • Instagram",
+    "_visible_text_length": 187
+  },
+  "final_decision": "INSUFFICIENT_EVIDENCE",
+  "final_reason": "Evidence score too low: 45/100."
+}

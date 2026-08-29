@@ -1,0 +1,32 @@
+{
+    "model_version": "V2",
+    "accuracy": 0.971,
+    "precision": 0.9796334012219959,
+    "recall": 0.962,
+    "f1_score": 0.970736629667003,
+    "roc_auc": 0.995544,
+    "pr_auc": 0.9954638751393227,
+    "tier1_threshold": 0.65,
+    "tier1_precision": 0.9796334012219959,
+    "tier1_recall": 0.962,
+    "tier1_f1": 0.970736629667003,
+    "training_rows": 3200,
+    "validation_rows": 800,
+    "test_rows": 1000,
+    "cross_validation": {
+        "folds": 5,
+        "accuracy_mean": 0.9747999999999999,
+        "accuracy_std": 0.0029257477676655616,
+        "precision_mean": 0.9677181411878027,
+        "recall_mean": 0.9823999999999999,
+        "f1_mean": 0.9749845481698101,
+        "roc_auc_mean": 0.9958248000000001
+    },
+    "leakage_control": {
+        "has_url_removed": true,
+        "lang_removed": true,
+        "time_zone_removed": true,
+        "utc_offset_removed": true,
+        "url_removed_from_profile_completeness": true
+    }
+}

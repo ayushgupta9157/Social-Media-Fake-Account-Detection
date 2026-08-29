@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hybrid Fake Profile Detection</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="logo">SH</div><div><b>SocialShield</b><span>Hybrid Detection</span></div></div>
+    <nav>
+      <a class="active" href="#dashboard">Dashboard</a>
+      <a href="#profile">Profile Analysis</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#tier1">Tier-1 XGBoost</a>
+      <a href="#tier2">Tier-2 Gemini</a>
+      <a href="#audit">Audit Reports</a>
+    </nav>
+    <div class="side-card">
+      <span id="systemDot" class="dot"></span>
+      <div><b id="systemStatus">Connecting...</b><small id="systemSub">Checking Python API</small></div>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <div><span class="eyebrow">AUTOMATED HYBRID FAKE PROFILE DETECTION</span><h1>Profile Intelligence</h1></div>
+      <div class="header-actions"><span class="pill">V6 Simulation</span><button id="themeBtn" title="Toggle theme">◐</button></div>
+    </header>
+
+    <section class="hero" id="dashboard">
+      <div>
+        <h2>Analyze a public social-media profile</h2>
+        <p>URL detection → scraping → evidence scoring → Tier-1 XGBoost → conditional Tier-2 Gemini.</p>
+      </div>
+      <form id="analyzeForm">
+        <input id="urlInput" value="https://www.instagram.com/gan_gstervivek/" placeholder="Enter public profile URL" autocomplete="url">
+        <button class="primary" id="analyzeBtn">Analyze Profile</button>
+      </form>
+      <div class="quick">
+        <button type="button" data-url="https://www.instagram.com/gan_gstervivek/">Instagram</button>
+        <button type="button" data-url="https://www.facebook.com/KGSofficiel/">Facebook</button>
+        <button type="button" data-url="https://x.com/example_user">X / Twitter</button>
+        <button type="button" data-url="https://www.linkedin.com/in/example-user/">LinkedIn</button>
+      </div>
+    </section>
+
+    <section class="grid stats">
+      <div class="stat"><span>Platform</span><strong id="platform">—</strong><small id="username">Awaiting profile</small></div>
+      <div class="stat"><span>Evidence Score</span><strong id="score">—</strong><small id="quality">—</small></div>
+      <div class="stat"><span>Tier-1 P(Fake)</span><strong id="fakeProb">—</strong><small id="tier1State">Not executed</small></div>
+      <div class="stat"><span>Final Decision</span><strong id="decision">—</strong><small id="decisionSub">Run an analysis</small></div>
+    </section>
+
+    <section class="analysis-grid" id="profile">
+      <div class="panel profile-panel">
+        <div class="panel-head"><h3>Profile Evidence</h3><span id="sourceBadge">—</span></div>
+        <div class="profile">
+          <div class="avatar-wrap"><img id="avatar" alt="Profile picture"><div id="verified" class="verified">✓</div></div>
+          <div><h2 id="name">No profile loaded</h2><p id="handle">@username</p><p id="bio">Profile information will appear here.</p></div>
+        </div>
+        <div class="profile-metrics">
+          <div><b id="followers">—</b><span>Followers</span></div>
+          <div><b id="following">—</b><span>Following</span></div>
+          <div><b id="posts">—</b><span>Posts</span></div>
+        </div>
+      </div>
+
+      <div class="panel pipeline" id="tier1">
+        <div class="panel-head"><h3>Detection Pipeline</h3><span id="runState">Idle</span></div>
+        <div id="steps">
+          <div class="step"><i>01</i><div><b>URL Detection</b><small>Waiting for profile URL</small></div><em>Idle</em></div>
+          <div class="step"><i>02</i><div><b>Public Scraping</b><small>Requests + Playwright evidence</small></div><em>Idle</em></div>
+          <div class="step"><i>03</i><div><b>Evidence Scoring</b><small>Profile completeness and signals</small></div><em>Idle</em></div>
+          <div class="step"><i>04</i><div><b>Tier-1 XGBoost</b><small>42-feature model handoff</small></div><em>Idle</em></div>
+          <div class="step"><i>05</i><div><b>Tier-2 Gemini</b><small>Conditional escalation</small></div><em>Idle</em></div>
+          <div class="step"><i>06</i><div><b>Final Decision</b><small>Hybrid result</small></div><em>Idle</em></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lower-grid" id="evidence">
+      <div class="panel">
+        <div class="panel-head"><h3>Evidence Fields</h3><span id="fieldCount">0 fields</span></div>
+        <div class="evidence-list" id="evidenceList"><div class="empty">Run an analysis to populate evidence.</div></div>
+      </div>
+      <div class="panel" id="tier2">
+        <div class="panel-head"><h3>Model Output</h3><span>Hybrid</span></div>
+        <div class="gauge"><div id="gaugeFill"></div><div class="gauge-label"><b id="gaugeValue">0%</b><span>fake probability</span></div></div>
+        <div class="model-row"><span>Tier-1 XGBoost</span><b id="xgbOut">—</b></div>
+        <div class="model-row"><span>Tier-2 Gemini</span><b id="geminiOut">Not required</b></div>
+      </div>
+    </section>
+
+    <section class="panel audit" id="audit">
+      <div class="panel-head"><h3>Live Audit Log</h3><button id="clearLog">Clear</button></div>
+      <pre id="log">[SYSTEM] Frontend initialized.
+[API] Waiting for Python backend...</pre>
+    </section>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
