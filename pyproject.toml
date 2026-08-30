@@ -1,2 +1,2 @@
-[tool.vercel]
-entrypoint = "backendapi:app"
+[tool.vercel] 
+entrypoint = "backendapi:app" 
